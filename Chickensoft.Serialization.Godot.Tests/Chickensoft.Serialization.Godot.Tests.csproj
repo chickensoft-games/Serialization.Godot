@@ -1,6 +1,6 @@
 <Project Sdk="Godot.NET.Sdk/4.7.2">
   <PropertyGroup>
-    <TargetFramework>net8.0</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
     <ImplicitUsings>disable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <EnableDynamicLoading>true</EnableDynamicLoading>
@@ -24,7 +24,7 @@
     <PackageReference Include="LightMock.Generator" Version="1.2.3" />
     <!-- Convenience wrapper around generated mocks. -->
     <PackageReference Include="LightMoq" Version="0.1.0" />
-    <PackageReference Include="System.Text.Json" Version="11.0.0" />
+    <PackageReference Include="System.Text.Json" Version="11.0.1" />
   </ItemGroup>
   <ItemGroup>
     <!-- Include the package to test. -->
